@@ -155,3 +155,8 @@ infographic/
 .claude-flow/install-manifest.json
 .swarm/
 .claude/settings.json.bak-*
+.claude-flow/policy/
+.claude-flow/protector-mod/
+.claude-flow/harness-active-policy.json
+.claude/proven-config.json
+.claude/.proven-config-version
